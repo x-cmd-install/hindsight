@@ -38,22 +38,22 @@ Total: **993,325** lines of code across **3445** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 63,900 · **Forks**: 7,415 · **Open issues**: 2,190 · **Contributors**: 290
+- **Stars**: 64,059 · **Forks**: 7,418 · **Open issues**: 2,198 · **Contributors**: 290
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 3751 · **Open PRs**: 14 · **Closed issues**: 2044 · **Open issues**: 146 · **Commits**: 4371
+- **Releases**: 79 · **Merged PRs**: 3751 · **Open PRs**: 15 · **Closed issues**: 2044 · **Open issues**: 154 · **Commits**: 4371
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 5 | 371 | 8 | 314 | 110 | 391 |
-| last60d | 2026-09-29 | 9 | 998 | 10 | 804 | 134 | 1070 |
-| 90d | 2026-08-30 | 11 | 1548 | 13 | 1086 | 137 | 1679 |
-| last180d | 2026-06-01 | 22 | 2545 | 14 | 1616 | 143 | 2799 |
-| 360d | 2025-12-03 | 79 | 3743 | 14 | 2042 | 146 | 4267 |
-| last720d | 2024-12-08 | 79 | 3750 | 14 | 2044 | 146 | 4371 |
+| 30d | 2026-10-30 | 5 | 351 | 9 | 301 | 118 | 391 |
+| last60d | 2026-09-30 | 8 | 964 | 11 | 790 | 142 | 1070 |
+| 90d | 2026-08-31 | 11 | 1513 | 14 | 1077 | 145 | 1679 |
+| last180d | 2026-06-02 | 22 | 2530 | 15 | 1610 | 151 | 2799 |
+| 360d | 2025-12-04 | 79 | 3741 | 15 | 2042 | 154 | 4267 |
+| last720d | 2024-12-09 | 79 | 3750 | 15 | 2044 | 154 | 4371 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for hindsight lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:38:01Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:08:03Z._
