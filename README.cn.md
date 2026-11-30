@@ -38,22 +38,22 @@ x install hindsight
 
 ## 流行度
 
-- **Star**: 64,059 · **Fork**: 7,418 · **开放 issue**: 2,198 · **贡献者**: 290
+- **Star**: 64,188 · **Fork**: 7,428 · **开放 issue**: 2,210 · **贡献者**: 290
 
 ## 累计统计
 
-- **发布数**: 79 · **已合并 PR**: 3751 · **开放 PR**: 15 · **已关闭 issue**: 2044 · **开放 issue**: 154 · **提交数**: 4371
+- **发布数**: 79 · **已合并 PR**: 3751 · **开放 PR**: 16 · **已关闭 issue**: 2044 · **开放 issue**: 166 · **提交数**: 4371
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 5 | 351 | 9 | 301 | 118 | 391 |
-| last60d | 2026-09-30 | 8 | 964 | 11 | 790 | 142 | 1070 |
-| 90d | 2026-08-31 | 11 | 1513 | 14 | 1077 | 145 | 1679 |
-| last180d | 2026-06-02 | 22 | 2530 | 15 | 1610 | 151 | 2799 |
-| 360d | 2025-12-04 | 79 | 3741 | 15 | 2042 | 154 | 4267 |
-| last720d | 2024-12-09 | 79 | 3750 | 15 | 2044 | 154 | 4371 |
+| 30d | 2026-10-31 | 5 | 351 | 10 | 291 | 130 | 0 |
+| last60d | 2026-10-01 | 8 | 947 | 12 | 770 | 154 | 0 |
+| 90d | 2026-09-01 | 11 | 1475 | 15 | 1068 | 157 | 0 |
+| last180d | 2026-06-03 | 21 | 2519 | 16 | 1607 | 163 | 0 |
+| 360d | 2025-12-05 | 77 | 3739 | 16 | 2042 | 166 | 0 |
+| last720d | 2024-12-10 | 79 | 3750 | 16 | 2044 | 166 | 4371 |
 
 ## Release 资产
 
@@ -95,6 +95,10 @@ x install hindsight
 | [vectorize-io-hindsight-client-1.3.0.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.0/vectorize-io-hindsight-client-1.3.0.tgz) | 449.8 KiB | `native/unknown` |
 | [vectorize-io-hindsight-control-plane-1.3.0.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.0/vectorize-io-hindsight-control-plane-1.3.0.tgz) | 27.9 MiB | `native/unknown` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/hindsight) 上共有 **6** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
+
 ## 改进这些数据
 
 hindsight 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `hindsight` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -104,4 +108,4 @@ hindsight 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:08:04Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T08:18:25Z._
