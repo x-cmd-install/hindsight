@@ -14,46 +14,46 @@ x install hindsight
 
 ## 代码洞察
 
-合计: **993,325** 行代码（覆盖前 5 种语言、共 **3445** 个文件）。
+合计: **996,543** 行代码（覆盖前 5 种语言、共 **3462** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 516,651 | 41,356 | 95,048 | 2186 |
-| Json | 208,190 | 0 | 0 | 141 |
-| TypeScript | 93,462 | 25,384 | 10,640 | 645 |
-| Go | 68,908 | 15,430 | 16,499 | 295 |
-| Tsx | 46,401 | 3,385 | 3,117 | 178 |
+| Python | 519,087 | 41,574 | 95,540 | 2200 |
+| Json | 208,350 | 0 | 0 | 141 |
+| TypeScript | 93,648 | 25,441 | 10,656 | 646 |
+| Go | 69,012 | 15,455 | 16,518 | 295 |
+| Tsx | 46,712 | 3,432 | 3,150 | 180 |
 
 ## 源代码
 
 - **上游仓库**: <https://github.com/vectorize-io/hindsight>
-- **官网**: <https://hindsight.vectorize.io/>
+- **官网**: <https://hindsight.ai/oss>
 - **许可证**: MIT
 
 ## 发布
 
 - **最新版本**: `v1.3.0` (2026-11-24)
-- **最近提交**: 2026-11-27
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 35 个
 
 ## 流行度
 
-- **Star**: 64,188 · **Fork**: 7,428 · **开放 issue**: 2,210 · **贡献者**: 290
+- **Star**: 64,436 · **Fork**: 7,433 · **开放 issue**: 2,238 · **贡献者**: 290
 
 ## 累计统计
 
-- **发布数**: 79 · **已合并 PR**: 3751 · **开放 PR**: 16 · **已关闭 issue**: 2044 · **开放 issue**: 166 · **提交数**: 4371
+- **发布数**: 79 · **已合并 PR**: 3783 · **开放 PR**: 23 · **已关闭 issue**: 2093 · **开放 issue**: 145 · **提交数**: 4404
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 351 | 10 | 291 | 130 | 0 |
-| last60d | 2026-10-01 | 8 | 947 | 12 | 770 | 154 | 0 |
-| 90d | 2026-09-01 | 11 | 1475 | 15 | 1068 | 157 | 0 |
-| last180d | 2026-06-03 | 21 | 2519 | 16 | 1607 | 163 | 0 |
-| 360d | 2025-12-05 | 77 | 3739 | 16 | 2042 | 166 | 0 |
-| last720d | 2024-12-10 | 79 | 3750 | 16 | 2044 | 166 | 4371 |
+| 30d | 2026-11-01 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 11 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 21 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 76 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 79 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -95,10 +95,6 @@ x install hindsight
 | [vectorize-io-hindsight-client-1.3.0.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.0/vectorize-io-hindsight-client-1.3.0.tgz) | 449.8 KiB | `native/unknown` |
 | [vectorize-io-hindsight-control-plane-1.3.0.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.0/vectorize-io-hindsight-control-plane-1.3.0.tgz) | 27.9 MiB | `native/unknown` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/hindsight) 上共有 **6** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 hindsight 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `hindsight` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +104,4 @@ hindsight 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:18:25Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:11:17Z._
