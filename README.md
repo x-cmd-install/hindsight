@@ -14,14 +14,14 @@ x install hindsight
 
 ## Code insight
 
-Total: **1,013,150** lines of code across **3529** files in the top 5 languages.
+Total: **1,013,764** lines of code across **3533** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 529,266 | 42,294 | 97,386 | 2249 |
-| Json | 210,254 | 0 | 0 | 140 |
-| TypeScript | 94,201 | 25,837 | 10,727 | 651 |
-| Go | 71,174 | 15,950 | 17,024 | 303 |
+| Python | 529,847 | 42,312 | 97,468 | 2252 |
+| Json | 210,223 | 0 | 0 | 141 |
+| TypeScript | 94,253 | 25,847 | 10,739 | 651 |
+| Go | 71,181 | 15,951 | 17,025 | 303 |
 | Tsx | 46,937 | 3,488 | 3,166 | 186 |
 
 ## Source
@@ -32,68 +32,72 @@ Total: **1,013,150** lines of code across **3529** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.3.1` (2026-12-02)
-- **Last commit**: 2026-12-10
+- **Latest**: `v1.3.2` (2026-12-10)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 35
 
 ## Popularity
 
-- **Stars**: 69,194 · **Forks**: 8,331 · **Open issues**: 2,407 · **Contributors**: 290
+- **Stars**: 70,435 · **Forks**: 8,622 · **Open issues**: 2,418 · **Contributors**: 290
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 3910 · **Open PRs**: 18 · **Closed issues**: 2222 · **Open issues**: 185 · **Commits**: 4537
+- **Releases**: 81 · **Merged PRs**: 3917 · **Open PRs**: 13 · **Closed issues**: 2224 · **Open issues**: 194 · **Commits**: 4545
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 19 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 72 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-20 | 80 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-11 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 20 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-16 | 72 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-21 | 81 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [hindsight-1.3.1.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight-1.3.1.tgz) | 15.1 KiB | `native/unknown` |
-| [hindsight-darwin-amd64](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight-darwin-amd64) | 4.0 MiB | `native/darwin/x64` |
-| [hindsight-darwin-arm64](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight-darwin-arm64) | 3.2 MiB | `native/darwin/arm64` |
-| [hindsight-linux-amd64](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight-linux-amd64) | 4.7 MiB | `native/linux/x64` |
-| [hindsight-linux-arm64](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight-linux-arm64) | 3.9 MiB | `native/linux/arm64` |
-| [hindsight-windows-amd64.exe](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight-windows-amd64.exe) | 4.0 MiB | `native/win/x64` |
-| [hindsight_all-1.3.1-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_all-1.3.1-py3-none-any.whl) | 13.7 KiB | `other` |
-| [hindsight_all-1.3.1-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_all-1.3.1-py3-none-any.whl.publish.attestation) | 9.4 KiB | `other` |
-| [hindsight_all-1.3.1.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_all-1.3.1.tar.gz) | 21.4 KiB | `native/unknown` |
-| [hindsight_all-1.3.1.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_all-1.3.1.tar.gz.publish.attestation) | 9.3 KiB | `other` |
-| [hindsight_all_slim-1.3.1-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_all_slim-1.3.1-py3-none-any.whl) | 2.5 KiB | `other` |
-| [hindsight_all_slim-1.3.1-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_all_slim-1.3.1-py3-none-any.whl.publish.attestation) | 9.4 KiB | `other` |
-| [hindsight_all_slim-1.3.1.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_all_slim-1.3.1.tar.gz) | 2.4 KiB | `native/unknown` |
-| [hindsight_all_slim-1.3.1.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_all_slim-1.3.1.tar.gz.publish.attestation) | 9.4 KiB | `other` |
-| [hindsight_api-1.3.1-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_api-1.3.1-py3-none-any.whl) | 4.0 KiB | `other` |
-| [hindsight_api-1.3.1-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_api-1.3.1-py3-none-any.whl.publish.attestation) | 9.3 KiB | `other` |
-| [hindsight_api-1.3.1.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_api-1.3.1.tar.gz) | 3.8 KiB | `native/unknown` |
-| [hindsight_api-1.3.1.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_api-1.3.1.tar.gz.publish.attestation) | 9.3 KiB | `other` |
-| [hindsight_api_slim-1.3.1-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_api_slim-1.3.1-py3-none-any.whl) | 2.6 MiB | `other` |
-| [hindsight_api_slim-1.3.1-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_api_slim-1.3.1-py3-none-any.whl.publish.attestation) | 9.5 KiB | `other` |
-| [hindsight_api_slim-1.3.1.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_api_slim-1.3.1.tar.gz) | 2.3 MiB | `native/unknown` |
-| [hindsight_api_slim-1.3.1.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_api_slim-1.3.1.tar.gz.publish.attestation) | 9.3 KiB | `other` |
-| [hindsight_client-1.3.1-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_client-1.3.1-py3-none-any.whl) | 541.0 KiB | `other` |
-| [hindsight_client-1.3.1-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_client-1.3.1-py3-none-any.whl.publish.attestation) | 9.4 KiB | `other` |
-| [hindsight_client-1.3.1.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_client-1.3.1.tar.gz) | 248.5 KiB | `native/unknown` |
-| [hindsight_client-1.3.1.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_client-1.3.1.tar.gz.publish.attestation) | 9.3 KiB | `other` |
-| [hindsight_embed-1.3.1-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_embed-1.3.1-py3-none-any.whl) | 832.0 KiB | `other` |
-| [hindsight_embed-1.3.1-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_embed-1.3.1-py3-none-any.whl.publish.attestation) | 9.4 KiB | `other` |
-| [hindsight_embed-1.3.1.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_embed-1.3.1.tar.gz) | 727.9 KiB | `native/unknown` |
-| [hindsight_embed-1.3.1.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/hindsight_embed-1.3.1.tar.gz.publish.attestation) | 9.5 KiB | `other` |
-| [LICENSE](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/LICENSE) | 1.0 KiB | `other` |
-| [THIRD_PARTY_LICENSES.txt](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/THIRD_PARTY_LICENSES.txt) | 368.1 KiB | `other` |
-| [vectorize-io-hindsight-all-1.3.1.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/vectorize-io-hindsight-all-1.3.1.tgz) | 10.0 KiB | `native/unknown` |
-| [vectorize-io-hindsight-client-1.3.1.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/vectorize-io-hindsight-client-1.3.1.tgz) | 456.3 KiB | `native/unknown` |
-| [vectorize-io-hindsight-control-plane-1.3.1.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.1/vectorize-io-hindsight-control-plane-1.3.1.tgz) | 28.2 MiB | `native/unknown` |
+| [hindsight-1.3.2.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight-1.3.2.tgz) | 15.1 KiB | `native/unknown` |
+| [hindsight-darwin-amd64](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight-darwin-amd64) | 4.0 MiB | `native/darwin/x64` |
+| [hindsight-darwin-arm64](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight-darwin-arm64) | 3.2 MiB | `native/darwin/arm64` |
+| [hindsight-linux-amd64](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight-linux-amd64) | 4.8 MiB | `native/linux/x64` |
+| [hindsight-linux-arm64](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight-linux-arm64) | 4.0 MiB | `native/linux/arm64` |
+| [hindsight-windows-amd64.exe](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight-windows-amd64.exe) | 4.0 MiB | `native/win/x64` |
+| [hindsight_all-1.3.2-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_all-1.3.2-py3-none-any.whl) | 13.7 KiB | `other` |
+| [hindsight_all-1.3.2-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_all-1.3.2-py3-none-any.whl.publish.attestation) | 9.4 KiB | `other` |
+| [hindsight_all-1.3.2.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_all-1.3.2.tar.gz) | 21.4 KiB | `native/unknown` |
+| [hindsight_all-1.3.2.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_all-1.3.2.tar.gz.publish.attestation) | 9.4 KiB | `other` |
+| [hindsight_all_slim-1.3.2-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_all_slim-1.3.2-py3-none-any.whl) | 2.5 KiB | `other` |
+| [hindsight_all_slim-1.3.2-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_all_slim-1.3.2-py3-none-any.whl.publish.attestation) | 9.5 KiB | `other` |
+| [hindsight_all_slim-1.3.2.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_all_slim-1.3.2.tar.gz) | 2.4 KiB | `native/unknown` |
+| [hindsight_all_slim-1.3.2.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_all_slim-1.3.2.tar.gz.publish.attestation) | 9.5 KiB | `other` |
+| [hindsight_api-1.3.2-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_api-1.3.2-py3-none-any.whl) | 4.0 KiB | `other` |
+| [hindsight_api-1.3.2-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_api-1.3.2-py3-none-any.whl.publish.attestation) | 9.5 KiB | `other` |
+| [hindsight_api-1.3.2.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_api-1.3.2.tar.gz) | 3.8 KiB | `native/unknown` |
+| [hindsight_api-1.3.2.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_api-1.3.2.tar.gz.publish.attestation) | 9.6 KiB | `other` |
+| [hindsight_api_slim-1.3.2-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_api_slim-1.3.2-py3-none-any.whl) | 2.6 MiB | `other` |
+| [hindsight_api_slim-1.3.2-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_api_slim-1.3.2-py3-none-any.whl.publish.attestation) | 9.5 KiB | `other` |
+| [hindsight_api_slim-1.3.2.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_api_slim-1.3.2.tar.gz) | 2.3 MiB | `native/unknown` |
+| [hindsight_api_slim-1.3.2.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_api_slim-1.3.2.tar.gz.publish.attestation) | 9.4 KiB | `other` |
+| [hindsight_client-1.3.2-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_client-1.3.2-py3-none-any.whl) | 549.9 KiB | `other` |
+| [hindsight_client-1.3.2-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_client-1.3.2-py3-none-any.whl.publish.attestation) | 9.4 KiB | `other` |
+| [hindsight_client-1.3.2.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_client-1.3.2.tar.gz) | 253.0 KiB | `native/unknown` |
+| [hindsight_client-1.3.2.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_client-1.3.2.tar.gz.publish.attestation) | 9.4 KiB | `other` |
+| [hindsight_embed-1.3.2-py3-none-any.whl](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_embed-1.3.2-py3-none-any.whl) | 832.0 KiB | `other` |
+| [hindsight_embed-1.3.2-py3-none-any.whl.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_embed-1.3.2-py3-none-any.whl.publish.attestation) | 9.6 KiB | `other` |
+| [hindsight_embed-1.3.2.tar.gz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_embed-1.3.2.tar.gz) | 727.9 KiB | `native/unknown` |
+| [hindsight_embed-1.3.2.tar.gz.publish.attestation](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/hindsight_embed-1.3.2.tar.gz.publish.attestation) | 9.4 KiB | `other` |
+| [LICENSE](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/LICENSE) | 1.0 KiB | `other` |
+| [THIRD_PARTY_LICENSES.txt](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/THIRD_PARTY_LICENSES.txt) | 368.3 KiB | `other` |
+| [vectorize-io-hindsight-all-1.3.2.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/vectorize-io-hindsight-all-1.3.2.tgz) | 10.0 KiB | `native/unknown` |
+| [vectorize-io-hindsight-client-1.3.2.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/vectorize-io-hindsight-client-1.3.2.tgz) | 462.4 KiB | `native/unknown` |
+| [vectorize-io-hindsight-control-plane-1.3.2.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/vectorize-io-hindsight-control-plane-1.3.2.tgz) | 28.1 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/hindsight). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -104,4 +108,4 @@ Install metadata for hindsight lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:18:54Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:03:57Z._
