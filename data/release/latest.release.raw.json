@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 15445,
       "digest": "sha256:39a64dbb717662a2d87dd4bfc8e23b059ca9545f978cc931406c2edb87e31551",
-      "download_count": 20,
+      "download_count": 30,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight-1.3.2.tgz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4208016,
       "digest": "sha256:68a21291b127df838541ccb1874500b25bf2b213b37b6db5e87643ff82e99705",
-      "download_count": 23,
+      "download_count": 31,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:51Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight-darwin-amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3389952,
       "digest": "sha256:cdb2bbf3906458489b3d1d34dcbec97ebf98891a8b172a7da892ba97f19761e1",
-      "download_count": 63,
+      "download_count": 115,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4996960,
       "digest": "sha256:627c57c2170822aab9e3ea5f7c20f1970d55323c3aa8fcf04076b42d82d8d08d",
-      "download_count": 95,
+      "download_count": 201,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:51Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight-linux-amd64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4158808,
       "digest": "sha256:f46092181fc29f17fad172d61678fefeb1dfd1d15e4307e876d8e08a4dd2f648",
-      "download_count": 29,
+      "download_count": 85,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight-linux-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4229120,
       "digest": "sha256:60e3bf121277921c311173e68cdbf59de4ed854eb3ca36c4d7aa7b9fab667818",
-      "download_count": 130,
+      "download_count": 253,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight-windows-amd64.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 14022,
       "digest": "sha256:e00b79d82884e5fd58879e48259c68a6fc6aa49321289b422974a322c1c87d82",
-      "download_count": 20,
+      "download_count": 27,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_all-1.3.2-py3-none-any.whl"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9675,
       "digest": "sha256:c5e54ee8093e0f85bf8a202fc925f741bab029d9d71ee21d6b9340a03df1ca87",
-      "download_count": 17,
+      "download_count": 21,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_all-1.3.2-py3-none-any.whl.publish.attestation"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 21894,
       "digest": "sha256:4c3671869cdd34c34e8b3058bb721f9221aa7a82317c72bedef20f891a1a55d6",
-      "download_count": 9,
+      "download_count": 17,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_all-1.3.2.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 9659,
       "digest": "sha256:c6ea918eec5e4907598a2532e1f362984a826dd0d7dd86a1a000b94e9a84b78d",
-      "download_count": 19,
+      "download_count": 23,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_all-1.3.2.tar.gz.publish.attestation"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2578,
       "digest": "sha256:57257930a1f6d3f63f46371b596c6a40935c910f2de2bf3d9b84b8c2e2899415",
-      "download_count": 9,
+      "download_count": 14,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_all_slim-1.3.2-py3-none-any.whl"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 9742,
       "digest": "sha256:e939a74ab759e26417b04a59dd1153ae85396a37b26553ff6660b9ebee944d12",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_all_slim-1.3.2-py3-none-any.whl.publish.attestation"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 2497,
       "digest": "sha256:f3be4fc6e8c9f20d98552775184090eefd834797a3bedd2ad0c1c352ec5348c5",
-      "download_count": 8,
+      "download_count": 15,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_all_slim-1.3.2.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 9687,
       "digest": "sha256:66e69f1b6dc7a09dde13b3a5d89e4b9d9d32240be3e913734639ac6a6bc25080",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_all_slim-1.3.2.tar.gz.publish.attestation"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 4144,
       "digest": "sha256:924037c7333003bdcc22bd4f36e8eafcfc979a6a05b2e8363c0187528785baa7",
-      "download_count": 11,
+      "download_count": 17,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_api-1.3.2-py3-none-any.whl"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 9722,
       "digest": "sha256:90edd2263b39480845a768b4f18600245ac79435dfd76b0ff2f5b37d03bdb975",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:43Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_api-1.3.2-py3-none-any.whl.publish.attestation"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 3934,
       "digest": "sha256:b14c8d5d265a0673c4cc625e0cab4c894668fcc7d1e4b6eff716adbaa7f74078",
-      "download_count": 8,
+      "download_count": 15,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_api-1.3.2.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 9800,
       "digest": "sha256:40763d67c9e8d21b18979e205a493bacbf75aa40928400b13232da045dd0e497",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_api-1.3.2.tar.gz.publish.attestation"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 2709762,
       "digest": "sha256:5f719f10528e5d6250848d852721cd2f87692c8e72e5562ad5b1b07b7f12625f",
-      "download_count": 13,
+      "download_count": 25,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_api_slim-1.3.2-py3-none-any.whl"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 9777,
       "digest": "sha256:12a296c9de4f1bdc82fd32efa78457bd63c9ba1f5b8d28a6f04c7679744a3a9f",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_api_slim-1.3.2-py3-none-any.whl.publish.attestation"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 2434927,
       "digest": "sha256:b5bfcf62289553a8306555738fb2bb5f58a19a957edebd7f6e0a807928026f2c",
-      "download_count": 8,
+      "download_count": 15,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_api_slim-1.3.2.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 9667,
       "digest": "sha256:c770ebc7b757a131949f266538f40a1dc7a298dc7cd88c13b8d8df02e7f31370",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_api_slim-1.3.2.tar.gz.publish.attestation"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 563076,
       "digest": "sha256:3dd9c7215f98072679a161247c3e798c3770fda12500997673b423659d3591e3",
-      "download_count": 10,
+      "download_count": 15,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_client-1.3.2-py3-none-any.whl"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 9585,
       "digest": "sha256:953b44866c6c50d83ae868829f2219e79799ad4cf5aa8b12c713513ee3fd401a",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_client-1.3.2-py3-none-any.whl.publish.attestation"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 259088,
       "digest": "sha256:af717dbc857f4725af181bdbb958993803f328c72c22d148f346cc71f9ce733b",
-      "download_count": 8,
+      "download_count": 15,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_client-1.3.2.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 9620,
       "digest": "sha256:b34d94106c9a15304aac15728a5299586b8119adaab1b731358aa91715e08023",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_client-1.3.2.tar.gz.publish.attestation"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 851934,
       "digest": "sha256:a973070de9e739ab9be6d242632659636f0e3ec043ba54404b7a18675bcd0b1a",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_embed-1.3.2-py3-none-any.whl"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 9816,
       "digest": "sha256:7c888d13f7903859dbb89625ae911b5888a2c559024c25dc64eae3a91baeac1a",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_embed-1.3.2-py3-none-any.whl.publish.attestation"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 745404,
       "digest": "sha256:314f36825403ae62b0e44620a6964dc1ae7e453142d1ede55fc0db37ae6588c9",
-      "download_count": 8,
+      "download_count": 15,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_embed-1.3.2.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 9667,
       "digest": "sha256:8e86597cdcf43da4dba9f2c883a875c07911f2c0436caa6900cf7a91c5cb06cf",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/hindsight_embed-1.3.2.tar.gz.publish.attestation"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 1075,
       "digest": "sha256:01fde0bedf83bdc185065d7af524a61690efe576a67f922eaff3a1280c17b63a",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:50Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/LICENSE"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 377187,
       "digest": "sha256:02e657051c5d5f2aa17aac0fc27e577e1ef6844d1d799afc23a70155c709f936",
-      "download_count": 10,
+      "download_count": 25,
       "created_at": "2026-12-10T17:25:42Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/THIRD_PARTY_LICENSES.txt"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 10258,
       "digest": "sha256:d409f87e348b5d2250edfa22e49b1ac7c1daea7fa6563a300662230144802fa5",
-      "download_count": 10,
+      "download_count": 15,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:50Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/vectorize-io-hindsight-all-1.3.2.tgz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 473483,
       "digest": "sha256:40e89847462a0b3be04c594e28aecfddd1ef6b49265aa065fdf603d1dc463292",
-      "download_count": 12,
+      "download_count": 22,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:42Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/vectorize-io-hindsight-client-1.3.2.tgz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 29474349,
       "digest": "sha256:fd7bc4c3bd285f2519a5ce1882cae0b90ed093042cbfbcef630b2612ba489039",
-      "download_count": 9,
+      "download_count": 26,
       "created_at": "2026-12-10T17:25:41Z",
       "updated_at": "2026-12-10T17:25:43Z",
       "browser_download_url": "https://github.com/hindsightai/hindsight/releases/download/v1.3.2/vectorize-io-hindsight-control-plane-1.3.2.tgz"
