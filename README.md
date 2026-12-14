@@ -14,15 +14,15 @@ x install hindsight
 
 ## Code insight
 
-Total: **1,013,756** lines of code across **3533** files in the top 5 languages.
+Total: **1,014,840** lines of code across **3534** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 529,847 | 42,312 | 97,468 | 2252 |
-| Json | 210,215 | 0 | 0 | 141 |
-| TypeScript | 94,253 | 25,847 | 10,739 | 651 |
+| Python | 529,937 | 42,322 | 97,490 | 2252 |
+| Json | 210,568 | 0 | 0 | 141 |
+| TypeScript | 94,854 | 25,935 | 10,779 | 651 |
 | Go | 71,181 | 15,951 | 17,025 | 303 |
-| Tsx | 46,937 | 3,488 | 3,166 | 186 |
+| Tsx | 46,972 | 3,494 | 3,171 | 187 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **1,013,756** lines of code across **3533** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.3.2` (2026-12-10)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 35
 
 ## Popularity
 
-- **Stars**: 72,309 · **Forks**: 9,061 · **Open issues**: 2,449 · **Contributors**: 290
+- **Stars**: 72,955 · **Forks**: 9,165 · **Open issues**: 2,456 · **Contributors**: 290
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 3920 · **Open PRs**: 13 · **Closed issues**: 2224 · **Open issues**: 225 · **Commits**: 4548
+- **Releases**: 81 · **Merged PRs**: 3932 · **Open PRs**: 17 · **Closed issues**: 2245 · **Open issues**: 211 · **Commits**: 4561
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 13 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 20 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 69 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 81 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-14 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 20 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-19 | 67 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-24 | 81 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -95,6 +95,10 @@ Total: **1,013,756** lines of code across **3533** files in the top 5 languages.
 | [vectorize-io-hindsight-client-1.3.2.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/vectorize-io-hindsight-client-1.3.2.tgz) | 462.4 KiB | `native/unknown` |
 | [vectorize-io-hindsight-control-plane-1.3.2.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/vectorize-io-hindsight-control-plane-1.3.2.tgz) | 28.1 MiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/hindsight). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for hindsight lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hindsight` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +108,4 @@ Install metadata for hindsight lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:11:57Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:59:39Z._
