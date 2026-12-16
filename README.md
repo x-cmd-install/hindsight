@@ -38,22 +38,22 @@ Total: **1,067,508** lines of code across **3691** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 73,647 · **Forks**: 9,133 · **Open issues**: 2,485 · **Contributors**: 291
+- **Stars**: 73,877 · **Forks**: 9,154 · **Open issues**: 2,487 · **Contributors**: 291
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 3990 · **Open PRs**: 16 · **Closed issues**: 2314 · **Open issues**: 171 · **Commits**: 4620
+- **Releases**: 81 · **Merged PRs**: 3990 · **Open PRs**: 19 · **Closed issues**: 2314 · **Open issues**: 173 · **Commits**: 4620
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 20 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 67 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-25 | 81 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-16 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-19 | 19 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-21 | 67 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-26 | 81 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -95,10 +95,6 @@ Total: **1,067,508** lines of code across **3691** files in the top 5 languages.
 | [vectorize-io-hindsight-client-1.3.2.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/vectorize-io-hindsight-client-1.3.2.tgz) | 462.4 KiB | `native/unknown` |
 | [vectorize-io-hindsight-control-plane-1.3.2.tgz](https://github.com/vectorize-io/hindsight/releases/download/v1.3.2/vectorize-io-hindsight-control-plane-1.3.2.tgz) | 28.1 MiB | `native/unknown` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/hindsight). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for hindsight lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hindsight` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +104,4 @@ Install metadata for hindsight lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:26:18Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:10:16Z._
